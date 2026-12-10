@@ -86,6 +86,7 @@ The program kept looping even when it was selected to end program.
 
 ### Did Pre-CS help me choose my college course?
 Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
+
 Pre-CS made me understand the responsibility and hardships that I will have to go through as I pursue my course. It made me understand how hard and challenging it can be, as a starter in the coding language especially in java. Although I found it difficult at first, it made me realize how useful and fun it can be to code programs that can help make tasks easier. From simple calculations to a record tracker, it helps in multiple ways based on how the code is used. It gave me motivation to pursue in computer based courses, being able to learn more and explore different types of codes.
 
 I am sure to some degree while also being skeptical in taking either of the two. I may lean more into information systems because of the demand in both IT and CS. I would like to learn more about the other types of coding in both courses but I am not sure if I can keep up with the demand it has.
