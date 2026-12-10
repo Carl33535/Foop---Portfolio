@@ -90,7 +90,5 @@ Pre-CS made me understand the responsibility and hardships that I will have to g
 
 I am sure to some degree while also being skeptical in taking either of the two. I may lean more into information systems because of the demand in both IT and CS. I would like to learn more about the other types of coding in both courses but I am not sure if I can keep up with the demand it has.
 
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
-
 ### My advice to an incoming Grade 11 Pre-CS learner
 You can always take pathways that you may like or wish to learn. But always remember to think of other options rather than relying on one. The more the merrier.
