@@ -93,3 +93,4 @@ I am sure to some degree while also being skeptical in taking either of the two.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
 You can always take pathways that you may like or wish to learn. But always remember to think of other options rather than relying on one. The more the merrier.
+PS: Thank you sir Kibs for being a great teacher, I really understood the lessons!
