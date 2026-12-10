@@ -55,11 +55,9 @@ The program kept looping even when it was selected to end program.
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
-
 ### Topic 1: Java Basics
-- **What I learned:** I learned basic codes like print
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I learned basic codes like print, inputs, operators, and different data types.
+- **What was hard, and what helped:** I found little difficulty in this topic as everything was easy to follow thanks to sir Kibs Instructions. I only found issues with computations such as the modulo where sometimes it doesn't give the right value (Operators and Type Casting).
 - **My best program here:** [link to the file](01-Java-Basics)
 
 ### Topic 2: Control Structures
