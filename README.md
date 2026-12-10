@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **Carl**. I am 18 years old this year. I plan on taking computer science as my course.
+Hi! I'm **Carl**. I am 18 years old this year. I'm still planning on which course to take but I might lean on computer science or IT.
 
 ---
 
@@ -58,27 +58,27 @@ The program kept looping even when it was selected to end program.
 ### Topic 1: Java Basics
 - **What I learned:** I learned basic codes like print, inputs, operators, and different data types.
 - **What was hard, and what helped:** I found little difficulty in this topic as everything was easy to follow thanks to sir Kibs Instructions. I only found issues with computations such as the modulo where sometimes it doesn't give the right value (Operators and Type Casting).
-- **My best program here:** [link to the file](01-Java-Basics)
+- **My best program here:** [[link to the file](https://github.com/Carl33535/Foop---Portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))](01-Java-Basics)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned:** I learned about how conditional structures work such as if statements and cases. These helped me with looking for specific choices in coding, making various options possible rather than only 1 run through. I also learned about loop statements which helps with the code in situations where u need to repeat the process if you require multiple choices.
+- **What was hard, and what helped:** The hard part would be the looping statements as sometimes the loop repeats. The activity Daily Steps tracker helped me understand how loops works and what types of variables I need to put and give operators to.
+- **My best program here:** [[link to the file](https://github.com/Carl33535/Foop---Portfolio/tree/main/02-Control-Structures/E-Wallet%20Program)](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned:** I learned that you can declare variables in the class before the main through methods such as static and private. I also learned of arrays where you can hold multiple values in one variable which makes specific values such as week days easier to loop.
+- **What was hard, and what helped:** I had a hard time figuring how arrays work in making the codes, but with the help of Grade Classification I understood that in can give a maximum length to a variable.
+- **My best program here:** [[link to the file](https://github.com/Carl33535/Foop---Portfolio/tree/main/03-Methods-And-Arrays/Hands-On%20Activity)](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **What I learned:** I learned that you can use multiple classes and use the declared variables from each one in a main java file.
+- **What was hard, and what helped:** I found it confusing how the new code works, especially the constructor. the School Coop vpl helped me with its guide and I found that the constructor can be used to assign objects to parameters.
+- **My best program here:** [[link to the file](https://github.com/Carl33535/Foop---Portfolio/tree/main/04-Classes-And-Objects/School%20Coop%20Item)](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **What I learned:** I learned about inheritance where you can make a child class inherit methods and fields from the parent class.
+- **What was hard, and what helped:** Similar to Topic 4, I found it confusing because of multiple files but with the help of School Coop (Inheritance), it made me understand how it inherits the methods and fields through constructors (super) and decleration.
+- **My best program here:** [[link to the file](https://github.com/Carl33535/Foop---Portfolio/tree/main/05-Inheritance/School%20Coop%20Item%20(Inheritance))](05-Inheritance)
 
 ---
 
@@ -86,9 +86,11 @@ The program kept looping even when it was selected to end program.
 
 ### Did Pre-CS help me choose my college course?
 Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
+Pre-CS made me understand the responsibility and hardships that I will have to go through as I pursue my course. It made me understand how hard and challenging it can be, as a starter in the coding language especially in java. Although I found it difficult at first, it made me realize how useful and fun it can be to code programs that can help make tasks easier. From simple calculations to a record tracker, it helps in multiple ways based on how the code is used. It gave me motivation to pursue in computer based courses, being able to learn more and explore different types of codes.
+
+I am sure to some degree while also being skeptical in taking either of the two. I may lean more into information systems because of the demand in both IT and CS. I would like to learn more about the other types of coding in both courses but I am not sure if I can keep up with the demand it has.
 
 > There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+You can always take pathways that you may like or wish to learn. But always remember to think of other options rather than relying on one. The more the merrier.
